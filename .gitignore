@@ -1,0 +1,17 @@
+# Environment and secrets
+.env
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Operational database
+data/ops.db
+
+# Generated traces
+traces/*
+!traces/.gitkeep
+
+# Generated files
+*.log
