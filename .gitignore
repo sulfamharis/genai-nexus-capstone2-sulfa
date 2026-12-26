@@ -1,13 +1,17 @@
 # Environment and secrets
 .env
+.env.*
 
-# Python environment
+!.env.example
+
+# Python environment and cache
 .venv/
 __pycache__/
 *.py[cod]
 
-# Operational database
+# Operational database and generated work
 data/ops.db
+data/work/
 
 # Generated traces
 traces/*

@@ -121,3 +121,10 @@ GitHub: https://github.com/sulfamharis/genai-nexus-capstone2-sulfa
 
 **GenAI Nexus Capstone 2 – Incident Response Agent**  
 Developed as part of the GenAI Nexus Capstone 2 project.
+## Focused Regression Evaluation
+
+Run: `python eval/evaluate.py`
+
+Scenarios S01 and S03 both passed with 50/50.
+
+Evaluation files: `test_set.json`, `evaluate.py`, `experiments.md`, and two audit traces in `sample_traces/`.
