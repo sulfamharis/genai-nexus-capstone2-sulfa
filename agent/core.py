@@ -478,7 +478,16 @@ IMPORTANT:
 - If Sev 1 conditions are not met but Sev 2 conditions are met,
   assign Sev 2.
 - Use the highest severity level whose conditions are actually satisfied.
+IMPORTANT ERROR-RATE SEVERITY EXAMPLES:
 
+- Payments is a tier-1 production service, but not every payments
+  incident is Sev 1.
+- Payments error rate of 3.4%:
+  - Below the Sev 1 threshold of 10%.
+  - Above the Sev 2 threshold of 2%.
+  - Therefore, classify it as Sev 2.
+- Payments error rate of 10% or higher qualifies as Sev 1.
+- Always apply the numerical thresholds before assigning severity.
 PAGING POLICY:
 
 - Sev 1: Page the incident lead.
