@@ -128,3 +128,15 @@ Run: `python eval/evaluate.py`
 Scenarios S01 and S03 both passed with 50/50.
 
 Evaluation files: `test_set.json`, `evaluate.py`, `experiments.md`, and two audit traces in `sample_traces/`.
+
+## Linux and macOS Installation
+
+Clone the repository and run: 
+```bash
+git clone https://github.com/sulfamharis/genai-nexus-capstone2-sulfa.git
+cd genai-nexus-capstone2-sulfa
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+cp .env.example .env
+```

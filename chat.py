@@ -1,4 +1,4 @@
-"""Interactive chat shell; agent wiring will be added next."""
+﻿"""Interactive command-line chat for the Veldra incident response agent."""
 import argparse
 from agent.core import respond
 
@@ -18,3 +18,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
