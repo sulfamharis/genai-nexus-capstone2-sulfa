@@ -140,3 +140,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 cp .env.example .env
 ```
+
+## Demo Video
+
+[Watch the project demo (4:55)](https://drive.google.com/file/d/1izY1mUOzPax4u74waT_DyOqFkEW_K3SO/view?usp=sharing)
